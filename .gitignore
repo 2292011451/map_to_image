@@ -1,0 +1,5 @@
+/.idea
+/__pycache__
+/venv
+/fire_level/__pycache__
+/fire_spread/__pycache__

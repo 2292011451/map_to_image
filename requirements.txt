@@ -1,0 +1,7 @@
+# 为了解决 fiona.path 兼容性问题而指定的特定版本
+fiona==1.8.22
+geopandas==0.11.1
+matplotlib==3.5.3
+pydantic==1.10.2
+starlette==0.20.4
+configparser==5.3.0

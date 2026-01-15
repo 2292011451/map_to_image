@@ -1,0 +1,6 @@
+
+ImportError:空间索引需要geopanda中的'rtree'或'pygeos'，但已安装rtree
+
+pip uninstall rtree
+sudo apt install libspatialindex-dev
+pip install rtree
